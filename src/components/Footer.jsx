@@ -47,7 +47,9 @@ const Footer = () => {
 
       {/* Bottom Copyright */}
       <div className="border-t border-gray-700 py-4 mt-10 text-center text-gray-500">
-        Copyright © 2025 Raviraj Somavat. All Rights Reserved.
+        <p>
+  Copyright &copy; {new Date().getFullYear()} Raviraj Somavat. All Rights Reserved.
+      </p>
       </div>
     </footer>
   )
